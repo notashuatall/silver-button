@@ -9,5 +9,6 @@ navigator.mediaDevices
   .catch((err) => console.log(err));
 
 cam.addEventListener("click", () => {
-  alert("Hand Coded By PMBPG");
+  alert("Hand Coded By SUBH");
 });
+
